@@ -50,14 +50,16 @@ Note that the lack of 'python3-' in the command is on purpose. This is a Linux d
 
 # Starting
 
-1. Install the 'LWDC Linux compatibility workaround' from GitHub(That's this page you're on right now probably)
+1. Click on 'lwdc_linux_compatibility_workaround.zip' from GitHub(That's this page you're on right now, you'll have to scroll up.)
 
-2. Unzip the program and move it to whatever location you like.
+2. Go to the three dots in the top right corner and click download.
 
-3. Try double clicking Program.py
+3. Unzip the program and move it to whatever location you like.
+
+4. Try double clicking Program.py
 If the file opens as a text editor, it does not have permissions. Go to the adding permissions part of the Errors.
 
-4. Click run or 'Run in terminal.'
+5. Click run or 'Run in terminal.'
 
 # Errors
 
