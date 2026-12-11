@@ -23,7 +23,7 @@ Installing dependencies:
 1. Python3
 2. pynput
 3. Tinker
-4. xdotool
+4. xdotool  
 
 
 
