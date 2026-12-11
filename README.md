@@ -1,6 +1,6 @@
 # Little-Writer-Desktop-Companion-Demo-Linux-compatibility-workaround
 
-This tool has only been tested for Linux Mint
+This tool has only been tested for Linux Mint  
 Redirects your inputs to the Little Writer Desktop Companion, there are more issues with the Linux version that has not been fixed. (When playing, make sure you click above the button you want to click due to an offset error.)
 
 If you encounter an error, look at the bottom for error handling.
