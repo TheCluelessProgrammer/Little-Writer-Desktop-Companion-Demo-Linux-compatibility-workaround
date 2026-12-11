@@ -1,2 +1,71 @@
 # Little-Writer-Desktop-Companion-Demo-Linux-compatibility-workaround
-Little Writer Desktop Companion Demo Linux compatibility workaround
+
+This tool has only been tested for Linux Mint
+Redirects your inputs to the Little Writer Desktop Companion, there are more issues with the Linux version that has not been fixed. (When playing, make sure you click above the button you want to click due to an offset error.)
+
+If you encounter an error, look at the bottom for error handling.
+
+Requirements:  
+Linux distribution.  
+Access to command panel with sudo privileges.  
+An internet connection.  
+
+Installing dependencies:
+1. Python3
+2. pynput
+3. Tinker
+4. xdotool
+
+
+
+1. Open command panel.
+Navigate to the bottom left menu, and search cmd to bring one up in the search results.
+
+2. run 'python3 -V' in cmd
+If it returns with a version number, skip step 3.
+
+3. If you don't have python, run 'apt install python3' in cmd
+
+4. run 'apt install python3-pynput' when it asks for permission, type 'y' and then hit Enter.
+(If the command panel states that 'python3-pynput is already the newest version then you've already done this step and can move on. The same thing applies to any time you use 'apt install' during this guide.)
+
+5. run 'apt install python3-tk' when it asks for permission, type 'y' and then hit Enter.
+
+6. run 'apt-get install xdotool' when it asks for permission, type 'y' and then hit Enter. 
+Note that the lack of 'python3-' in the command is on purpose. This is a Linux dependency rather than a Python one, if you're using pip you'll have to run this command as is without converting it to pip.
+
+
+
+
+
+
+# Starting
+
+1. Install the 'LWDC Linux compatibility workaround' from GitHub(That's this page you're on right now probably)
+
+2. Unzip the program and move it to whatever location you like.
+
+3. Try double clicking Program.py
+If the file opens as a text editor, it does not have permissions. Go to the adding permissions part of the Errors.
+
+
+
+# Errors
+
+
+## Installing dependency is not working.
+If you don't have the proper permissions, you won't be allowed to install anything.  
+Try adding sudo to the start of your command.  
+By default it should ask for your sudo password.(Your sudo password should be the same as your login password, by default.)
+
+
+
+## Adding permissions
+1. Right click on Program.py 
+2. Click on Properties.
+3. Go to Permissions.
+4. Make sure the 'Allow running file as executable.' is checked.
+Repeat this process for Type.sh
+
+Disclaimer
+I vibecoded some of this, not proud of it, but I really didn't know what to do, and at the time I wasn't planning to publicly release it.
