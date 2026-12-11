@@ -35,7 +35,7 @@ If it returns with a version number, skip step 3.
 
 3. If you don't have python, run 'apt install python3' in cmd
 
-4. run 'apt install python3-pynput' when it asks for permission, type 'y' and then hit Enter.
+4. run 'apt install python3-pynput' when it asks for permission, type 'y' and then hit Enter.  
 (If the command panel states that 'python3-pynput is already the newest version then you've already done this step and can move on. The same thing applies to any time you use 'apt install' during this guide.)
 
 5. run 'apt install python3-tk' when it asks for permission, type 'y' and then hit Enter.
