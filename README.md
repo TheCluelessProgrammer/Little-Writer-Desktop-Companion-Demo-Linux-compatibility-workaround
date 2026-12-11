@@ -19,13 +19,13 @@ Linux distribution.
 Access to command panel with sudo privileges.  
 An internet connection.  
 
-Installing dependencies:
+You'll need to install the following:
 1. Python3
 2. pynput
 3. Tinker
 4. xdotool  
 
-
+To do this:
 
 1. Open command panel.
 Navigate to the bottom left menu, and search cmd to bring one up in the search results.
