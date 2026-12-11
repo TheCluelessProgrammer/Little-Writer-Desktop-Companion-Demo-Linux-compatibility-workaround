@@ -40,8 +40,8 @@ If it returns with a version number, skip step 3.
 
 5. run 'apt install python3-tk' when it asks for permission, type 'y' and then hit Enter.
 
-6. run 'apt-get install xdotool' when it asks for permission, type 'y' and then hit Enter. 
-Note that the lack of 'python3-' in the command is on purpose. This is a Linux dependency rather than a Python one, if you're using pip you'll have to run this command as is without converting it to pip.
+6. run 'apt-get install xdotool' when it asks for permission, type 'y' and then hit Enter.  
+Note that the lack of 'python3-' in the command, that is on purpose. This is a Linux dependency rather than a Python one, if you're using pip you'll have to run this command as is without converting it to pip.
 
 
 
