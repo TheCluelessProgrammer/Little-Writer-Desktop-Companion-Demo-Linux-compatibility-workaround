@@ -5,6 +5,15 @@ Redirects your inputs to the Little Writer Desktop Companion, there are more iss
 
 If you encounter an error, look at the bottom for error handling.
 
+
+# !!! Warning !!!
+
+**I don't actually know much about programming, this is my first ever project being put out to the world.**  
+**When you close the project it won't fully close. It will only stop sending commands to desktop companion.**  
+**The only way to fully close it is to restart your computer, meaning that repeatedly opening and closing this will slowly eat up performance.**  
+**This shouldn't be a problem if you regularly turn on and off your computer. But if you leave your computer on for months on end without turning it off once, I don't know what will happen.**
+
+
 Requirements:  
 Linux distribution.  
 Access to command panel with sudo privileges.  
@@ -48,10 +57,9 @@ Note that the lack of 'python3-' in the command is on purpose. This is a Linux d
 3. Try double clicking Program.py
 If the file opens as a text editor, it does not have permissions. Go to the adding permissions part of the Errors.
 
-
+4. Click run or 'Run in terminal.'
 
 # Errors
-
 
 ## Installing dependency is not working.
 If you don't have the proper permissions, you won't be allowed to install anything.  
