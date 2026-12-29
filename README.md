@@ -35,6 +35,13 @@ If it returns with a version number, skip step 3.
 
 3. If you don't have python, run 'apt install python3' in cmd
 
+# !!! Warning !!!
+**I have since learned that you're apparently not supposed to use 'apt install' for Python dependencies. Since you're giving root access to a program you're installing, which is not the greatest idea for security reasons. You're supposed to use the pip installer, which I don't know how to do. So I recommend you research that some other place. Sorry.**
+**You'll need to install the following:
+pynput
+tkinter**
+**You'll still need to use: "apt-get install xdotool" It's different since it's not a Python dependency. I'll leave the old instructions up in case you don't care about the risk, just don't say I didn't warn you**
+
 4. run 'apt install python3-pynput' when it asks for permission, type 'y' and then hit Enter.  
 (If the command panel states that 'python3-pynput is already the newest version then you've already done this step and can move on. The same thing applies to any time you use 'apt install' during this guide.)
 
